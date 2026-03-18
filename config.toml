@@ -1,0 +1,5 @@
+# mac-mouse configuration
+# Place this file at ~/.config/mac-mouse/config.toml
+
+# Reverse mouse wheel scroll direction (true = Windows-like behavior)
+reverse_mouse_scroll = true
